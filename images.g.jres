@@ -1,0 +1,22 @@
+{
+    "image1": {
+        "data": "hwQQABAAAAAAAAAAAP//AAAAAADwZmYPAAAAAPBmZg8AAAAAb2Zm9gAAAP9vZmb2AADwZmZmZvYAAG9mZm9m9gAAb/Zv9mb2AABvZmb2ZvYAAG9mZvZm9gAAb/Zv9mb2AABvZmZvZvYAAPBmZmZm9gAAAP9mZmYPAAAAAP9mZg8AAAAAAP//AA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "slimetael"
+    },
+    "image2": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAA/w8AAAAAAPAi8gAAAAAALyIiDwAAAPAiIiIPAAAALyIiLw8AAAAvIvIiDwAAAC//8iIPAAAALyLyIg8AAAAv/yIvDwAAAC8iIiIPAAAALyIi8g8AAAAvIiL/AAAAAPAi8gAAAAAAAP8PAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "redslimeangry"
+    },
+    "image3": {
+        "data": "hwQQABAAAAAAAAAAAAAAAAAAAAAAAAAAAADwDwAAAAAAAB/xAAAAAADwEf8AAPAPAB/xAAAAH/HwEfH///8RDx8R7+7u/vEPHxHv7u7+8Q/wEfH///8RDwAf8QAAAB/xAPAR/wAA8A8AAB/xAAAAAAAA8A8AAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "arrow"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}
